@@ -1,0 +1,7 @@
+{
+  "name": "GDROP - Secure QR File Transfer",
+  "description": "GDROP is a high-performance, secure P2P file transfer platform using WebRTC and QR codes for instant cross-device sharing, built by Guru Rengarajan.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
